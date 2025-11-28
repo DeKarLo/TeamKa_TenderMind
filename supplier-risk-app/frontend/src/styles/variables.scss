@@ -1,0 +1,39 @@
+// FinTech Color Palette
+$primary-color: #0066ff;
+$primary-dark: #0052cc;
+$primary-light: #3385ff;
+$success-color: #00c851;
+$warning-color: #ffbb33;
+$danger-color: #ff4444;
+$info-color: #33b5e5;
+
+// Neutrals
+$dark-bg: #0a0e27;
+$card-bg: #151932;
+$card-hover: #1a1f3a;
+$border-color: #2a2f4f;
+$text-primary: #ffffff;
+$text-secondary: #a0aec0;
+$text-muted: #718096;
+
+// Gradients
+$gradient-primary: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+$gradient-success: linear-gradient(135deg, #11998e 0%, #38ef7d 100%);
+$gradient-danger: linear-gradient(135deg, #eb3349 0%, #f45c43 100%);
+
+// Shadows
+$shadow-sm: 0 2px 4px rgba(0, 0, 0, 0.1);
+$shadow-md: 0 4px 6px rgba(0, 0, 0, 0.15);
+$shadow-lg: 0 10px 20px rgba(0, 0, 0, 0.2);
+$shadow-glow: 0 0 20px rgba(102, 126, 234, 0.3);
+
+// Border Radius
+$radius-sm: 4px;
+$radius-md: 8px;
+$radius-lg: 12px;
+$radius-xl: 16px;
+
+// Transitions
+$transition-fast: 0.15s ease;
+$transition-normal: 0.3s ease;
+$transition-slow: 0.5s ease;
